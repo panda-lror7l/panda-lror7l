@@ -2,14 +2,16 @@
 
 # 대나무뿡댕이
 
-호기심으로 개발해보고 있는 학생입니다!  
-좋아하는 것에 필요한 게 없으면 직접 만들어서 씁니다.
+덕질하다가 필요한 게 없으면 직접 만들어버리는 편이에요.  
+요즘은 스텔라이브 팬 도구를 만들고 있습니다.
 
 </div>
 
 ---
 
-### 🌌 스텔 노트 (StelNote)
+## 🌌 스텔 노트 (StelNote)
+
+[![스텔 노트 미리보기](https://raw.githubusercontent.com/panda-lror7l/stelnote/main/assets/img/og.png)](https://panda-lror7l.github.io/stelnote/)
 
 스텔라이브를 좋아하는 마음으로 혼자 만든 **비공식 팬 노트**입니다.  
 생일 D-DAY, 멤버 도감, 입덕 연대기, 링크 허브를 한 페이지에 모았고  
@@ -18,7 +20,7 @@
 
 [**사이트 열기**](https://panda-lror7l.github.io/stelnote/) · [코드](https://github.com/panda-lror7l/stelnote)
 
-### 같이 쓰는 것들
+## 같이 쓰는 것들
 
 | 도구 | 하는 일 |
 | --- | --- |
@@ -29,7 +31,7 @@
 
 > 개인용으로 쓰는 타비 카페 알림 봇([tabi-cafe-watch](https://github.com/panda-lror7l/tabi-cafe-watch))도 같은 방식으로 돌아갑니다.
 
-### 쓰는 것
+## 쓰는 것
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
@@ -42,7 +44,7 @@
 
 서버비는 0원으로. 정적 페이지는 GitHub Pages, 주기적으로 도는 일은 GitHub Actions와 Cloudflare Workers로 돌립니다.
 
-### GitHub
+## GitHub
 
 <div align="center">
 
