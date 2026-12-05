@@ -11,7 +11,7 @@
 
 ## 🌌 스텔 노트 (StelNote)
 
-[![스텔 노트 미리보기](https://raw.githubusercontent.com/panda-lror7l/stelnote/main/assets/img/og.png)](https://panda-lror7l.github.io/stelnote/)
+[![스텔 노트 실제 화면](https://raw.githubusercontent.com/panda-lror7l/panda-lror7l/main/assets/stelnote-preview.png)](https://panda-lror7l.github.io/stelnote/)
 
 스텔라이브를 좋아하는 마음으로 혼자 만든 **비공식 팬 노트**입니다.  
 생일 D-DAY, 멤버 도감, 입덕 연대기, 링크 허브를 한 페이지에 모았고  
