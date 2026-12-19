@@ -1,5 +1,8 @@
 <div align="center">
 
+[![스텔라이브 생방 현황](https://tabi-my-bot.stelnote.workers.dev/badge/live.svg)](https://panda-lror7l.github.io/stelnote/)
+[![봇 상태](https://tabi-my-bot.stelnote.workers.dev/badge/status.svg)](https://tabi-my-bot.stelnote.workers.dev/api/health-all)
+
 # 대나무뿡댕이
 
 덕질하다가 필요한 게 없으면 직접 만들어버리는 편이에요.  
